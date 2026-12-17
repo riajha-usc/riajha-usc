@@ -6,8 +6,8 @@ I care about AI systems that stay correct: code owns the decisions, the model ha
 
 **Highlights**
 
+- 🏆 **Winner Founder's Award and $10,000 prize, Airwallex Agentic Banking Hackathon 2026** (3,000+ submissions globally across 16 countries) with [Treza AI](https://github.com/riajha-usc/treza-ai)
 - 🏆 **Winner, ABB Accelerator Hackathon 2026** (1,000+ participants) with [Drive-Saver Copilot](https://github.com/riajha-usc/drive-saver-copilot)
-- 🎯 **Finalist, Airwallex Agentic Banking Hackathon 2026** (3,000+ submissions globally) with [Treza AI](https://github.com/riajha-usc/treza-ai)
 - 🔬 **MLH Fellow, G-Research open source:** built an [LLM agent that sources quantum computing case studies](https://github.com/riajha-usc/openqase-scraper) for OpenQase, evaluated on 71 maintainer-labelled links
 - 📄 **First author**, [Neural Computing and Applications (Springer), 2023](https://link.springer.com/article/10.1007/s00521-023-08300-x), cited 8 times
 
